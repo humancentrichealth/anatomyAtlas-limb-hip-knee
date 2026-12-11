@@ -1,0 +1,9 @@
+{
+  "job": "LIMB-HIP-KNEE",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-bilateral-coxofemoral-acetabular-labrum-ligamentum-teres-and-tibiofemoral-patellofemoral-cruciate-meniscal-collateral-complexes-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Bilateral coxofemoral, tibiofemoral and patellofemoral teaching anatomy with discrete capsules, named articular bone regions and connective tissue constituents.",
+  "openScope": "The complete articulated primary field samples native bones and registered connective tissues before sectioning. Whole fibrous capsule walls have an independent intact same-frame 56 field and display. Both coarse hip escape routes cross actual native walls and belong to the whole-field diagnostic. The four 48 same-frame regional sources provide the selected fluid fields. Native fluid cap centroids exclude measured bone and soft-tissue occupancy. Three-dimensional positive paths additionally reject edges intersecting native capsule and constituent triangle surfaces. The ligand terminal patches and labral apposition are finite geometric fittings. The C-shaped meniscal horn terminals and transverse bridges retain measured preparation clearances. Capsule and exposed-articular modes are separate preparations. Six-coordinate poses are small geometric demonstrations with no clinical load calibration. The earlier verified unilateral regional package remains active as a detail binding. The separately prepared femoral display shaft has nearest proximal clearances of 1.148 mm right and 1.198 mm left, and 0.600 mm to each separately prepared distal condyle bilaterally.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave79\\limb-hip-knee-bilateral-r3"
+}
